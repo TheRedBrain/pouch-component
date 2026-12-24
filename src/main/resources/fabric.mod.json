@@ -1,31 +1,30 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "pouchcomponent",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Pouch Component",
+	"description": "Adds a data component that transforms items into pouches for coins (or any other item).",
 	"authors": [
-		"Me!"
+		"TheRedBrain"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/TheRedBrain/pouch-component"
 	},
-	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
+	"license": "MIT",
+	"icon": "assets/pouchcomponent/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"com.github.theredbrain.pouchcomponent.PouchComponent"
 		],
 		"client": [
-			"com.example.client.ExampleModClient"
+			"com.github.theredbrain.pouchcomponent.client.PouchComponentClient"
 		]
 	},
 	"mixins": [
-		"modid.mixins.json",
+		"pouchcomponent.mixins.json",
 		{
-			"config": "modid.client.mixins.json",
+			"config": "pouchcomponent.client.mixins.json",
 			"environment": "client"
 		}
 	],
